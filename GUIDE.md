@@ -165,6 +165,8 @@ frwca example.txt
 prf Whatever you want.
 closef
 ```
+### Using variables
+To use a variable, you just type the dollar sign ($) followed by the name (ex.: `$var`). to get a literal $, double it. if the name of the variable is not valid, it will be ignored. Names can contain alphanumeric characters and underscores.
 ## Templates
 Since there is not a builtin command to generate a template, yet, here is how to generate one by hand:<br>
 It follows a simple syntax: `name.ext=value` (doesn't support escapes). <br>
