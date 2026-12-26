@@ -9,7 +9,7 @@ Its syntax may result weird at first, but it's meant around the user. Easy file 
 
 ## Windows defender
 
-It is 100% safe if used correctly, nut windows defender will probably flag it because it uses APIs and advanced filesystem. If you don't trust the pre-compiled PE, compile the file yourself. It is a single C source file, no dependancies, and if you still don't trust it... Read all the 594 lines.<br><br>
+It is 100% safe if used correctly, but windows defender will probably flag it because it uses APIs and advanced filesystem. If you don't trust the pre-compiled PE, compile the file yourself. It is a single C source file, no dependancies, and if you still don't trust it... Read all the 594 lines.<br><br>
 
 # Warning
 
