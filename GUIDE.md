@@ -113,7 +113,7 @@ frwon example.txt
 ```
 ### frwoa (or filea)
 **Syntax:** `frwoa/filea <file>`<br>
-Opens \<file\> in the global handle. Opens a file like `frwon`, doesn't fail if file doesn't exists by creating it. `filea` is an alias.
+Opens \<file\> in the global handle. Opens a file like `frwon`, doesn't fail if file doesn't exist by creating it. `filea` is an alias.
 **Example:**
 ```
 frwoa example.txt
@@ -126,12 +126,9 @@ Creates a directory called \<name\>.
 Deletes a directory called \<name\>.
 ### rmvf
 **Syntax:** `rmvf <file>`<br>
-Delets the file called \<file\>.
-### rmvf
-**Syntax:** `rmvf <file>`<br>
-Delets the file called \<file\>.
+Deletes the file called \<file\>.
 ### movef
-**Syntax:** `movef <file1>, <file2>`<br>
+**Syntax:** `movef <file1> <file2>`<br>
 Moves the content in \<file1\> into \<file2\>. Works for renaming too.
 ### closef
 **Syntax:** `closef`<br>
@@ -146,14 +143,14 @@ Picks the content in the file \<file\> and prints it, line by line. Doesn't requ
 **Syntax:** `setenv <name> <value>`<br>
 Creates a local variable called \<name\> and assigns \<value\> to it. If \<value\> is empty, assigns "undefined". The variable is 100% local and won't overwrite important things like `%PATH%`, don't worry.
 ### copyof
-**Syntax:** `copyof <file\> <file2`<br>
+**Syntax:** `copyof <file1> <file2>`<br>
 Copies the content in \<file1\> into \<file2\>. Overwrites if existing.
 ### copyf
-**Syntax:** `copyf <file\> <file2`<br>
+**Syntax:** `copyf <file1> <file2>`<br>
 Copies the content in \<file1\> into \<file2\>. Fails if existing.
 ### dir
 **Syntax:** `dir <extension>`<br>
-Elencates every file with extension \<extension\> in the current directory, with time and date and size in bytes. At the end, gives sum of size in bytes and kilobytes and a count of the files and the directories. if \<extension\> is empty, elencates everything. 
+Lists every file with extension \<extension\> in the current directory, with time and date and size in bytes. At the end, gives sum of size in bytes and kilobytes and a count of the files and the directories. if \<extension\> is empty, elencates everything. 
 ### template
 **Syntax:** `template <template_name> <dirname>`<br>
 Creates a directory called \<dirname\> following the lines in the \<template_name\> template. If the template doesn't exist, creates empty directory.
